@@ -1,0 +1,57 @@
+{
+  "logistic_regression": {
+    "accuracy": 0.6986666666666667,
+    "precision": 0.698267403587648,
+    "recall": 0.6986666666666667,
+    "f1": 0.6983064421689332
+  },
+  "ann": {
+    "accuracy": 0.6943333333333334,
+    "precision": 0.6896131649041466,
+    "recall": 0.6943333333333334,
+    "f1": 0.6914564891774819
+  },
+  "log_confusion_matrix": [
+    [
+      773,
+      205,
+      12
+    ],
+    [
+      242,
+      576,
+      202
+    ],
+    [
+      15,
+      228,
+      747
+    ]
+  ],
+  "ann_confusion_matrix": [
+    [
+      775,
+      201,
+      14
+    ],
+    [
+      244,
+      538,
+      238
+    ],
+    [
+      19,
+      201,
+      770
+    ]
+  ],
+  "train_rows": 12000,
+  "test_rows": 3000,
+  "epochs_run": 21,
+  "final_train_accuracy": 0.6977083086967468,
+  "final_val_accuracy": 0.6787499785423279,
+  "best_val_accuracy": 0.6804166436195374,
+  "final_train_loss": 0.6471282243728638,
+  "final_val_loss": 0.6757137775421143,
+  "tensorflow_version": "2.21.0"
+}
